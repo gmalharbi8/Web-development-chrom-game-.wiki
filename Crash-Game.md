@@ -1,3 +1,4 @@
+
 # overview of our project:
 
 In this project, we build a dynamic website which is a makeover of the famous Google Chrome Dinosaur Game, but with more distinguishing and advanced properties. It's called 'Crash Game'. Our target audience is anyone who wants to enjoy a dynamic competitive game.
@@ -29,5 +30,11 @@ In order to deal with this file, we used “include” to import these methods i
  
 As an example of including a database file, the highest_scores.php file includes a database file and calls a select method that is equivalent to executing this SQL command (SELECT NAME, MAX(SCORE) as SCORE FROM SCORE_HISTORY, USER WHERE USER_ID = ID GROUP BY USER_ID ORDER BY SCORE DESC;) that will be fitch the highest score for each user and display it for the user into the table.
 Also, the sign_up.php file includes a database file and calls the insert method that is equivalent to executing this SQL command (INSERT INTO USER (NAME, EMAIL, PASSWORD) VALUES ('username', 'email', 'password')) that adds the user information to the database.
+
+## Flow chart: 
+
+![DA720EAA-6CF1-4516-A507-D2CF09EC2235](https://user-images.githubusercontent.com/102873246/167278266-434ba1b3-d631-4d03-b079-1aa6831dd466.jpeg)
+
+By using draw.io tool 
 
 
