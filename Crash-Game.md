@@ -10,8 +10,11 @@ css-tricks: https://css-tricks.com
 ## Dynamic Components:
 Due to the use of php language and its embedding in web pages (html), we have included JavaScript files in these php files:
 1.game.php (player.js, obstacle.js, sketch.js)
+
 2.index.php (sign_in_script.js)
+
 3.sign_up.php (sign_up_script.js)
+
 
 ## Business logic:
 
